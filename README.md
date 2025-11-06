@@ -1,5 +1,5 @@
 📸 EzPIc Face Recognition Pipeline (Hybrid Architecture)
-Repository Link: https://github.com/ay-ush-17/Ezpic_Pipeline
+
 
 This project implements the core recognition engine for the EzPIc Photo Retrieval System. It is designed around a Hybrid/On-Device architecture to solve the trade-off between high pose-invariant accuracy and sub-100ms real-time processing speed, fulfilling all core project mandates.
 
